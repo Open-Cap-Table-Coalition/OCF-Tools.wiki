@@ -21,3 +21,6 @@ quantity|Numeric
 1. The quantity of the stock issuance referred to in the balance_security_id variable must be equal to the quantity of the stock issuance referred to in the security_id variable minus the quantity variable
 1. The stock_class_id of the stock issance in the balance_security_id and resulting_security_id variables must be the same as the stock_class_id of the stock issuance reffered to in the security_id variable
 # Notes / Open questions
+Does a stock issuance have to be approved before it is transferred? (Discussed - feels like a warning for now but needs further investigation)
+
+Can the dates of the stock issuances referred to in the resulting_security_ids or balance_security_id be in the future?
